@@ -5778,4 +5778,5 @@ LocalSize=4,6,92,88
 3=Neutral,CAAIRP,256,99,22,0,None,0,0,1,0,0,None,None,None,0,0
 4=Neutral,CATHOSP,256,98,98,0,None,0,0,1,0,0,None,None,None,0,0
 
-
+[Riparius]
+Value=75
